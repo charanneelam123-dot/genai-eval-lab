@@ -7,7 +7,9 @@ Compare prompt variants using reproducible cases, deterministic grading, latency
 A focused evaluation example. For the larger deployed application, see [llm-evaluation-mlops](https://github.com/charanneelam123-dot/llm-evaluation-mlops).
 
 Project by Charan Neelam. Python 3.11+; no third-party packages required.
-All bundled business data is fictional.
+All bundled business data is fictional.
+
+**Public retrieval benchmark:** [14 search configurations on 50,000 arXiv abstracts](arxiv-retrieval/REPORT.md), with per-query rankings and a one-command reproduction.
 
 ## Quick start
 
